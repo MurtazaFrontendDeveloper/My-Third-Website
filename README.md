@@ -52,12 +52,6 @@ This project was built to:
 
 ---
 
-## 📷 Preview
-
-*Add a screenshot of your website here if you want*  
-
----
-
 ## 🚀 Live Demo
 
 [Live Demo 👉](https://murtazafrontenddeveloper.github.io/My-Third-Website/)

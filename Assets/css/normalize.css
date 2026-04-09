@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+a{
+    text-decoration: none;
+    color: var(--black);
+}
+li{
+    list-style: none;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+:root{
+    --white:#FFFFFF;
+    --black:#000000;
+    --light-white:#F5F5F5;
+    --dark-blues:#161B2A;
+    --light-blue:#2962FF;
+    --orange:#ffa500;
+    --lighty-black:#00000077;
+    --primary-font:Arial, "Helvetica Neue", Helvetica, sans-serif;
+    --secendery-font:Arial, Helvetica, sans-serif
+}
+h1,h2,h3,h4{
+    font-family: var(--primary-font);
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+h5,h6{
+    font-family: var(--primary-font);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p,a,span{
+    font-family: var(--secendery-font);
+    font-optical-sizing: auto;
+    font-weight: 0;
+    font-style: normal;
+}
